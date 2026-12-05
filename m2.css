@@ -1,0 +1,278 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+
+background:#011425;
+color:#fff;
+
+}
+
+header{
+
+background:#011425;
+padding:20px 8%;
+position:fixed;
+width:100%;
+z-index:100;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+nav h2{
+
+color:#fff;
+
+}
+
+nav ul{
+
+display:flex;
+gap:30px;
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:#fff;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#5C7C89;
+
+}
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+background:linear-gradient(135deg,#011425,#1F4959);
+
+}
+
+.hero-text{
+
+width:50%;
+
+}
+
+.hero-text h1{
+
+font-size:65px;
+color:#fff;
+
+}
+
+.hero-text h2{
+
+color:#5C7C89;
+margin:20px 0;
+
+}
+.role{
+    font-size:30px;
+    font-weight:600;
+    height:40px;
+    overflow:hidden;
+}
+
+#role-text{
+    display:inline-block;
+    opacity:1;
+    transform:translateY(0);
+    transition:opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-out{
+    opacity:0;
+    transform:translateY(15px);
+}
+
+.fade-in{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.hero-text p{
+
+line-height:1.8;
+
+}
+
+
+
+.buttons{
+
+margin-top:30px;
+
+}
+
+.btn{
+
+padding:14px 28px;
+background:#5C7C89;
+color:#fff;
+text-decoration:none;
+border-radius:8px;
+margin-right:15px;
+transition:.4s;
+
+}
+
+.btn:hover{
+
+background:#1F4959;
+
+}
+
+.secondary{
+
+background:#242424;
+
+}
+
+section{
+
+padding:90px 8%;
+
+}
+
+section h2{
+
+font-size:40px;
+margin-bottom:40px;
+color:#5C7C89;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+.card{
+
+background:#242424;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:1px solid transparent;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+border:1px solid #5C7C89;
+
+}
+
+.card i{
+
+font-size:40px;
+color:#5C7C89;
+margin-bottom:20px;
+
+}
+
+#contact{
+
+text-align:center;
+
+}
+/* Social Icons */
+
+.social{
+    margin-top:25px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:25px;
+}
+
+.social a{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:45px;
+    height:45px;
+    color:#fff;
+    text-decoration:none;
+    transition:0.3s ease;
+}
+
+.social a i{
+    font-size:32px;
+}
+
+.social a img{
+    width:32px;
+    height:32px;
+    object-fit:contain;
+    filter:brightness(0) invert(1);   /* Makes the logo white */
+}
+
+.social a:hover{
+    transform:translateY(-5px);
+    color:#5C7C89;
+}
+
+.social a:hover img{
+    filter:none;   /* Shows original LeetCode colors on hover */
+}
+.social iconify-icon{
+    font-size:32px;
+    color:#ffffff;
+    transition:0.3s ease;
+}
+
+.social a:hover iconify-icon{
+    color:#5C7C89;
+}
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column-reverse;
+justify-content:center;
+text-align:center;
+
+}
+
+.hero-text{
+
+width:100%;
+
+}
+
+
+nav ul{
+
+display:none;
+
+}
+
+}
